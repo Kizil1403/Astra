@@ -471,7 +471,7 @@ _S = {
                        "durumlarda uçuş doktoruna yönlendirir.\n\nBu sürümde saat verileri simülasyondur. Normal "
                        "aralıklar örnek değerlerdir ve ekibin veri analiziyle güncellenecektir.",
                        "**Astra** — astronaut health monitoring software "
-                       "Challenge.\n\n- Tracks values from the smartwatch and shows them with colors.\n- Explains "
+                       "\n- Tracks values from the smartwatch and shows them with colors.\n- Explains "
                        "what each value means and what to do in simple language.\n- Supports mental health with "
                        "daily check-ins, exercises and a journal.\n- Does not replace a doctor; it directs to the "
                        "Flight Surgeon in serious situations.\n\nIn this version the watch data is simulated. "
