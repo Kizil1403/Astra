@@ -464,13 +464,13 @@ _S = {
     "hepsini_sil_onay": ("Evet, tüm verilerin silinmesini istiyorum", "Yes, I want to delete all data",
                          "Sí, quiero eliminar todos los datos", "Да, удалить все данные"),
     "hepsini_sil": ("Tüm verileri sil", "Delete all data", "Eliminar todos los datos", "Удалить все данные"),
-    "hakkinda_metni": ("**Astra** — NASA Space Apps Challenge için geliştirilmiş astronot sağlık izleme "
+    "hakkinda_metni": ("**Astra** — Astronotlar İçin Sağlık İzleme Uygulaması "
                        "yazılımı.\n\n- Akıllı saatten gelen değerleri izler ve renklerle gösterir.\n- Her değer "
                        "için ne anlama geldiğini ve ne yapılması gerektiğini sade bir dille anlatır.\n- Ruh sağlığını "
                        "günlük kontroller, egzersizler ve günlük ile destekler.\n- Doktorun yerine geçmez; ciddi "
                        "durumlarda uçuş doktoruna yönlendirir.\n\nBu sürümde saat verileri simülasyondur. Normal "
                        "aralıklar örnek değerlerdir ve ekibin veri analiziyle güncellenecektir.",
-                       "**Astra** — astronaut health monitoring software built for the NASA Space Apps "
+                       "**Astra** — astronaut health monitoring software "
                        "Challenge.\n\n- Tracks values from the smartwatch and shows them with colors.\n- Explains "
                        "what each value means and what to do in simple language.\n- Supports mental health with "
                        "daily check-ins, exercises and a journal.\n- Does not replace a doctor; it directs to the "
