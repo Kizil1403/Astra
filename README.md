@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/logo.png" width="120" alt="ASTRA logo"></p>
 
 <h1 align="center">ASTRA — Crew Health Monitoring System</h1>
-<p align="center"><b>NASA Space Apps Challenge · Create Health Monitoring Software for Astronauts on Space Missions</b></p>
+<p align="center"><b>Create Health Monitoring Software for Astronauts on Space Missions</b></p>
 
 ---
 
